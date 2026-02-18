@@ -1,0 +1,50 @@
+{
+  "name": "hardhat-project",
+  "version": "1.0.0",
+  "description": "Modernized Solidity contracts with Hardhat testing",
+  "main": "index.js",
+  "scripts": {
+    "test": "hardhat test",
+    "test:ethcare": "hardhat test test/EthCare.test.js",
+    "test:optimized": "hardhat test test/EthCareOptimized.test.js",
+    "test:coverage": "hardhat coverage",
+    "test:gas": "REPORT_GAS=true hardhat test",
+    "test:foundry": "forge test",
+    "test:foundry:verbose": "forge test -vv",
+    "test:foundry:gas": "forge test --gas-report",
+    "test:foundry:coverage": "forge coverage",
+    "test:all": "npm test && forge test",
+    "compile": "hardhat compile",
+    "compile:foundry": "forge build",
+    "deploy:optimized:localhost": "hardhat run scripts/deploy-optimized.js --network localhost",
+    "deploy:optimized:sepolia": "hardhat run scripts/deploy-optimized.js --network sepolia",
+    "deploy:localhost": "hardhat run scripts/deploy-ethcare.js --network localhost",
+    "deploy:sepolia": "hardhat run scripts/deploy-ethcare.js --network sepolia",
+    "node": "hardhat node",
+    "clean": "hardhat clean && forge clean"
+  },
+  "keywords": [
+    "hardhat",
+    "solidity",
+    "ethereum",
+    "smart-contracts"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^4.0.0",
+    "@nomicfoundation/hardhat-chai-matchers": "^2.0.0",
+    "@nomicfoundation/hardhat-ethers": "^3.0.0",
+    "@nomicfoundation/hardhat-network-helpers": "^1.0.0",
+    "@nomicfoundation/hardhat-verify": "^2.0.0",
+    "@openzeppelin/contracts": "^5.0.1",
+    "@typechain/ethers-v6": "^0.5.0",
+    "@typechain/hardhat": "^9.0.0",
+    "chai": "^4.3.10",
+    "ethers": "^6.10.0",
+    "hardhat": "^2.19.4",
+    "hardhat-gas-reporter": "^1.0.9",
+    "solidity-coverage": "^0.8.5",
+    "typechain": "^8.3.0"
+  }
+}
